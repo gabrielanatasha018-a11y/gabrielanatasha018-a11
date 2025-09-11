@@ -12,6 +12,5 @@
 ##### Este projeto foi desenvolvido com o objetivo de criar um calendário que identificasse automaticamente finais de semana e feriados. Foi um dos projetos mais desafiadores que já enfrentei, pois exigiu lógica complexa, atenção aos detalhes e uma boa organização do código.
 
 # Tecnologia 
-## HTML
-<a href="https://www.flaticon.com/br/icones-gratis/html" title="html ícones">Html ícones criados por Freepik - Flaticon</a>>
+## HTML               |
 
